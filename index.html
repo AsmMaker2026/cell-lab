@@ -160,6 +160,14 @@ textarea{width:100%;min-height:95px;border:1px solid #cbd9d1;border-radius:12px;
 #flashcards .fc-empty{padding:28px;background:#f7faf7;border:1px dashed var(--line);border-radius:15px;text-align:center;color:var(--muted)}
 @media(max-width:650px){#flashcards .fc-card{min-height:390px}#flashcards .fc-stat{padding:9px}#flashcards .fc-ratings{gap:5px}#flashcards .fc-rate{font-size:.8rem}}
 
+
+/* Impressum */
+.site-imprint{max-width:1100px;margin:34px auto 18px;padding:0 20px;color:var(--muted);font-size:.88rem}
+.site-imprint details{border-top:1px solid var(--line);padding:14px 0}
+.site-imprint summary{cursor:pointer;font-weight:750;color:var(--ink)}
+.site-imprint .imprint-content{padding:14px 0 4px;line-height:1.65}
+.site-imprint a{color:inherit}
+
 </style>
 </head>
 <body>
@@ -452,5 +460,21 @@ document.querySelectorAll("#fcFilters .fc-filter").forEach(b=>b.addEventListener
 fcEl("fcMode").addEventListener("change",e=>{fcMode=e.target.value;fcIndex=0;fcRender();});fcRender();
 })();
 </script>
+
+
+<footer class="site-imprint">
+ <details>
+  <summary>Impressum</summary>
+  <div class="imprint-content">
+   <strong>Verantwortlich für dieses Projekt</strong><br>
+   Isabel Asmus-Werner<br><br>
+   <strong>Riesener-Gymnasium</strong><br>
+   Schützenstraße 23<br>
+   45964 Gladbeck<br><br>
+   <strong>E-Mail:</strong>
+   <a href="mailto:iasmus-werner@riesener-gymnasium.de">iasmus-werner@riesener-gymnasium.de</a>
+  </div>
+ </details>
+</footer>
 
 </body></html>
